@@ -38,7 +38,7 @@ Raw sequencing data are not included in this GitHub repository.
 
 ## Authors
 
-**Chloé Perrod¹˒², A. Madrigal-Avilés¹, J. Aguadé-Gorgorió¹, Y. Wen¹˒², P. Viana-Mendonça¹, A. García-Pérez¹, S. T. Rahman², J. Barclay¹, G. Manfili¹, J. Pera¹, H. M. Bunce¹, R. A. M. De Bruin², H. K. A. Mikkola³˒⁴, V. Calvanese¹˒²˒³\***
+**C. Perrod¹˒², A. Madrigal-Avilés¹, J. Aguadé-Gorgorió¹, Y. Wen¹˒², P. Viana-Mendonça¹, A. García-Pérez¹, S. T. Rahman², J. Barclay¹, G. Manfili¹, J. Pera¹, H. M. Bunce¹, R. A. M. De Bruin², H. K. A. Mikkola³˒⁴, V. Calvanese¹˒²˒³\***
 
 ### Affiliations
 
